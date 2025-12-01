@@ -4,41 +4,33 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Job Board Template</title>
-
-    <!-- Main CSS -->
     <link rel="stylesheet" href="style.css">
-
-    <!-- FontAwesome Icons -->
-    <link rel="stylesheet">
-          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
 </head>
 <body>
 
-    <!-- HEADER -->
     <header class="header">
-        <div class="containe"></div>
-        
         <div class="container">
-        <div class="logo">
-    <img src="IMGS/logoo.png" alt="Job Board Logo">
-</div>
+            <div class="logo">
+                <img src="IMGS/image.png" alt="Job Board Logo">
+                <h1 class="logo-title">JobBoard</h1>
+            </div>
 
-                <ul class="nav-links">
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="jobs.html">Jobs</a></li>
-                    <li><a href="companies.html">Companies</a></li>
-                    <li><a href="blog.html">Blog</a></li>
-                    <li><a href="contact.html">Contact</a></li>
-                    <li><a href="post-job.html" class="btn-post">Post a Job</a></li>
-                </ul>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="./jobs.html">Jobs</a></li>
+                <li><a href="./companies.html">Companies</a></li>
+                <li><a href="./blog.html">Blog</a></li>
+                <li><a href="./contact.html">Contact</a></li>
+                <li><a href="./post-job.html" class="btn-post">Post a Job</a></li>
+            </ul>
         </div>
     </header>
 
-    <!-- HERO SECTION -->
     <section class="hero">
         <div class="container hero-container">
-            <h2>The Easiest Way To Get Your Dream Job</h2>
-            <p>Browse thousands of job listings from top companies worldwide.</p>
+            <h2 class="hero-title">The Easiest Way To Get Your Dream Job</h2>
+            <p class="hero-subtitle">Browse thousands of job listings from top companies worldwide.</p>
 
             <div class="search-box">
                 <input type="text" placeholder="Job title or keyword">
@@ -46,66 +38,71 @@
                 <button>Search</button>
             </div>
         </div>
+        <div class="hero-overlay"></div>
     </section>
 
-    <!-- FEATURED JOBS -->
     <section class="featured-jobs container">
         <h3>Featured Jobs</h3>
 
         <div class="jobs-grid">
-
             <div class="job-card">
-                <h4>UI/UX Designer</h4>
-                <p>Google • San Francisco, CA</p>
+                <div class="job-header">
+                    <h4>UI/UX Designer</h4>
+                    <p class="company-location">Google • San Francisco, CA</p>
+                </div>
                 <span class="tag">Full-Time</span>
                 <p class="description">
                     Join Google's creative design team to build intuitive and beautiful user experiences.
                 </p>
-                <p class="requirements">
+                <div class="requirements">
                     <strong>Requirements:</strong><br>
                     • 2+ years experience<br>
                     • Proficiency in Figma<br>
                     • Strong problem-solving skills
-                </p>
+                </div>
+                <a href="#" class="apply-btn">Apply Now</a>
             </div>
 
             <div class="job-card">
-                <h4>Frontend Developer</h4>
-                <p>Microsoft • New York, NY</p>
-                <span class="tag">Part-Time</span>
+                <div class="job-header">
+                    <h4>Frontend Developer</h4>
+                    <p class="company-location">Microsoft • New York, NY</p>
+                </div>
+                <span class="tag tag-part-time">Part-Time</span>
                 <p class="description">
                     Build clean and responsive UIs for cloud applications.
                 </p>
-                <p class="requirements">
+                <div class="requirements">
                     <strong>Requirements:</strong><br>
                     • React or Vue<br>
                     • TypeScript<br>
                     • REST APIs
-                </p>
+                </div>
+                <a href="#" class="apply-btn">Apply Now</a>
             </div>
 
             <div class="job-card">
-                <h4>Product Manager</h4>
-                <p>Amazon • Remote</p>
-                <span class="tag">Remote</span>
+                <div class="job-header">
+                    <h4>Product Manager</h4>
+                    <p class="company-location">Amazon • Remote</p>
+                </div>
+                <span class="tag tag-remote">Remote</span>
                 <p class="description">
                     Lead the vision and roadmap for marketplace tools.
                 </p>
-                <p class="requirements">
+                <div class="requirements">
                     <strong>Requirements:</strong><br>
                     • 3+ years PM experience<br>
                     • Communication skills<br>
                     • Data-driven mindset
-                </p>
+                </div>
+                <a href="#" class="apply-btn">Apply Now</a>
             </div>
-
         </div>
     </section>
 
-    <!-- FOOTER -->
     <footer class="footer">
         <div class="container footer-content">
-
             <div class="footer-section">
                 <h3>JobBoard</h3>
                 <p>Your trusted platform for finding the best tech jobs.</p>
@@ -124,18 +121,17 @@
 
             <div class="footer-section">
                 <h4>Contact Us</h4>
-                <p>Email: support@jobboard.com</p>
-                <p>Phone: +254727739553</p>
+                <p><i class="fas fa-envelope"></i> support@jobboard.com</p>
+                <p><i class="fas fa-phone"></i> +254727739553</p>
             </div>
 
             <div class="footer-section">
                 <h4>Newsletter</h4>
-                <form>
-                    <input type="email" placeholder="Your email">
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your email" required>
                     <button type="submit">Subscribe</button>
                 </form>
             </div>
-
         </div>
 
         <div class="footer-bottom">
